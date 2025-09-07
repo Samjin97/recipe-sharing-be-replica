@@ -9,5 +9,9 @@ namespace RecipeHub.Domain.Entities
         public string StepText { get; set; } = string.Empty;
         public int StepNumber { get; set; }
 
+        // Navigation Properties
+        public Recipe? Recipe { get; set; }
+
+
     }
 }

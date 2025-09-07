@@ -14,7 +14,6 @@ namespace RecipeHub.Domain.Entities
 
         // Navigation Properties
         public ICollection<Recipe> Recipes { get; set; } = new List<Recipe>();
-        public User? User { get; set; }
-        public int UserId { get; set; }
+        
     }
 }
