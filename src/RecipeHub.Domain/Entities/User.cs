@@ -9,7 +9,8 @@ namespace RecipeHub.Domain.Entities
         public string Name { get; set; } = string.Empty;
         public string Email { get; set; } = string.Empty;
         public string Username { get; set; } = string.Empty;
-        public byte[] PasswordHash { get; set; } = Array.Empty<byte>();
+        public string PasswordHash { get; set; } = string.Empty;
+        public bool IsVerified { get; set; } = false;
         public string? Bio { get; set; }
         public string? ProfileImageUrl { get; set; }
 
