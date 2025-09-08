@@ -14,12 +14,12 @@ namespace RecipeHub.Infrastructure.Configurations
             builder.HasOne(rc => rc.Recipe)
                 .WithMany(r => r.RecipeCategories)
                 .HasForeignKey(rc => rc.RecipeId)
-                .OnDelete(DeleteBehavior.Cascade);
+                .OnDelete(DeleteBehavior.Restrict);
 
             builder.HasOne(rc => rc.Category)
                 .WithMany(r => r.RecipeCategories)
                 .HasForeignKey(rc => rc.CategoryId)
-                .OnDelete(DeleteBehavior.Cascade);
+                .OnDelete(DeleteBehavior.Restrict);
 
         }
     }

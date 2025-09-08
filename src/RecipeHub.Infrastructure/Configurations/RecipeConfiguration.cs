@@ -41,7 +41,7 @@ namespace RecipeHub.Infrastructure.Configurations
             builder.HasOne(r => r.User)
                 .WithMany(u => u.Recipes)
                 .HasForeignKey(r => r.UserId) //fk
-                .OnDelete(DeleteBehavior.Cascade);
+                .OnDelete(DeleteBehavior.Restrict);
         }
     }
 }

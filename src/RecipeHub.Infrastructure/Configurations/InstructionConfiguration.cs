@@ -14,7 +14,7 @@ namespace RecipeHub.Infrastructure.Configurations
             builder.HasOne(i => i.Recipe)
                 .WithMany(r => r.Instructions)
                 .HasForeignKey(i => i.RecipeId)
-                .OnDelete(DeleteBehavior.Cascade); //fk
+                .OnDelete(DeleteBehavior.Restrict); //fk
 
             builder.Property(i => i.StepText)
                 .IsRequired()
