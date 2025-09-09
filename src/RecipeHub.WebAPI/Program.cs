@@ -7,7 +7,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Register Db Context
 builder.Services.AddDbContext<RecipeHubDBContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("LocalDB")));
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 
 // Add EmailService + OtpService
