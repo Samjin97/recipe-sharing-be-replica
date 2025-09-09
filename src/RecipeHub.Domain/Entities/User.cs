@@ -16,5 +16,6 @@ namespace RecipeHub.Domain.Entities
         // Navigation Properties
         public ICollection<Recipe> Recipes { get; set; } = new List<Recipe>();
         public ICollection<UserSavedRecipe> SavedRecipes { get; set; } = new List<UserSavedRecipe>();
+        public ICollection<Category> Categories { get; set; } = new List<Category>();
     }
 }
