@@ -41,8 +41,8 @@ namespace RecipeHub.WebAPI.Controllers
             {
                 Email = userDto.Email,
                 Name = userDto.Name,
-                PasswordHash = BCrypt.Net.BCrypt.HashPassword(userDto.Password)
-                //isVerified = false
+                PasswordHash = BCrypt.Net.BCrypt.HashPassword(userDto.Password),
+                IsVerified = false
             };
             _context.Users.Add(user);
             await _context.SaveChangesAsync();
@@ -65,7 +65,7 @@ namespace RecipeHub.WebAPI.Controllers
             if (user == null)
                 return NotFound("User not found");
 
-            //user.IsVerified = true;
+            user.IsVerified = true;
             await _context.SaveChangesAsync();
 
             return Ok(new { Message = "Email verified successfully" });
